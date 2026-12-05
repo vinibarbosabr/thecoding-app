@@ -1750,13 +1750,13 @@
     {
       "epoch": 5042,
       "startHeight": 227634737,
-      "final": false,
+      "final": true,
       "sampledAt": "2026-12-05T09:45:22.929Z",
       "stake": "439069697957008086571771746713",
       "nextStake": "439086400759585187799415814960",
-      "reward": null,
-      "endorsementsExpected": 9245,
-      "endorsementsProduced": 9106,
+      "reward": "16702802577101227644068247",
+      "endorsementsExpected": 43199,
+      "endorsementsProduced": 42758,
       "blocksExpected": 0,
       "blocksProduced": 0,
       "chunksExpected": 0,
@@ -1764,6 +1764,24 @@
       "networkTotalStaked": "606429062139521570084360019165645",
       "networkValidators": 350,
       "circulatingSupply": "1313544527153727831650454882957815"
+    },
+    {
+      "epoch": 5043,
+      "startHeight": 227677937,
+      "final": false,
+      "sampledAt": "2026-12-05T21:27:59.721Z",
+      "stake": "439086400759585187799415814960",
+      "nextStake": "439103165499799494290634616364",
+      "reward": null,
+      "endorsementsExpected": 39879,
+      "endorsementsProduced": 39496,
+      "blocksExpected": 0,
+      "blocksProduced": 0,
+      "chunksExpected": 0,
+      "chunksProduced": 0,
+      "networkTotalStaked": "605327532285831758071503886322381",
+      "networkValidators": 349,
+      "circulatingSupply": "1313569421528565254012628725572714"
     }
   ]
 }
