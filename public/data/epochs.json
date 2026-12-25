@@ -2484,6 +2484,24 @@
       "networkTotalStaked": "607397625862232217605932861756726",
       "networkValidators": 325,
       "circulatingSupply": "1315296402464111943853578254273537"
+    },
+    {
+      "epoch": 5112,
+      "startHeight": 230658745,
+      "final": false,
+      "sampledAt": "2026-12-25T19:27:20.718Z",
+      "stake": "442935165190616186515209366158",
+      "nextStake": "442952086060761825335468137253",
+      "reward": null,
+      "endorsementsExpected": 13371,
+      "endorsementsProduced": 13330,
+      "blocksExpected": 0,
+      "blocksProduced": 0,
+      "chunksExpected": 0,
+      "chunksProduced": 0,
+      "networkTotalStaked": "607365215842215675730883473935811",
+      "networkValidators": 316,
+      "circulatingSupply": "1315347706580858965848605419806777"
     }
   ]
 }
